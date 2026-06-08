@@ -1,0 +1,43 @@
+.nutrition__content { padding: 0 12px; }
+
+.nutrition__hero {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.nutrition__hero-stats {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nutrition__hero-stat { text-align: center; }
+
+.nutrition__macros {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.nutrition__macro-item { text-align: center; }
+
+.nutrition__meal-group {
+  margin-bottom: 10px;
+  padding: 14px 16px;
+}
+
+.nutrition__meal-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.nutrition__food-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  border-top: 1px solid var(--border-panel);
+}

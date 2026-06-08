@@ -1,0 +1,42 @@
+.sleep__content { padding: 0 12px; }
+
+.sleep__today-card { padding: 20px; }
+
+.sleep__today-top {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.sleep__today-details { flex: 1; }
+
+.sleep__time-row {
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  margin-bottom: 0;
+}
+
+.sleep__time-block {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  flex: 1;
+}
+
+.sleep__stages {
+  display: flex;
+  gap: 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-panel);
+}
+
+.sleep__empty-card { padding: 16px; }
+
+.sleep__history-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+}

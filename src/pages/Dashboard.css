@@ -1,0 +1,144 @@
+.dashboard { }
+
+.dashboard__header {
+  padding: 16px 16px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.dashboard__greeting {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.5px;
+}
+
+.dashboard__date {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.dashboard__streak {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border-panel);
+  border-radius: 12px;
+  padding: 8px 14px;
+}
+
+.dashboard__streak-fire { font-size: 18px; }
+.dashboard__streak-count { font-family: var(--font-mono); font-size: 18px; font-weight: 700; color: var(--accent-tertiary); line-height: 1; }
+.dashboard__streak-label { font-family: var(--font-display); font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted); }
+
+.dashboard__content {
+  padding: 0 12px;
+}
+
+/* Rings card */
+.dashboard__rings-card {
+  padding: 20px;
+}
+
+.dashboard__rings-grid {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dashboard__ring-main {
+  flex-shrink: 0;
+}
+
+.dashboard__ring-inner {
+  text-align: center;
+}
+
+.dashboard__ring-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.dashboard__ring-label {
+  font-family: var(--font-display);
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.dashboard__ring-pct {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent-primary);
+  margin-top: 2px;
+}
+
+.dashboard__rings-secondary {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dashboard__ring-small-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dashboard__ring-small-info {
+  flex: 1;
+}
+
+.dashboard__ring-small-val {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.dashboard__ring-small-label {
+  font-family: var(--font-display);
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Mood */
+.dashboard__mood-card {
+  padding: 14px 16px;
+}
+
+.dashboard__mood-display {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dashboard__mood-emoji {
+  font-size: 32px;
+}
+
+/* Stats grid */
+.dashboard__stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.dashboard__stat-tile {
+  padding: 14px;
+}

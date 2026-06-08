@@ -1,0 +1,98 @@
+.vitals__content { padding: 0 12px; }
+
+.vitals__water-hero { padding: 20px; }
+
+.vitals__water-visual {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.vitals__water-bottle {
+  width: 70px;
+  height: 120px;
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-radius: 8px 8px 12px 12px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--bg-elevated);
+}
+
+.vitals__water-fill {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(180deg, rgba(0, 212, 255, 0.6) 0%, rgba(0, 150, 200, 0.8) 100%);
+  transition: height 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 0 0 10px 10px;
+}
+
+.vitals__water-fill::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 0; right: 0;
+  height: 6px;
+  background: rgba(0, 212, 255, 0.4);
+  border-radius: 50%;
+  animation: wave 2s ease-in-out infinite;
+}
+
+@keyframes wave {
+  0%, 100% { transform: scaleX(1) translateX(0); }
+  50% { transform: scaleX(1.1) translateX(-5%); }
+}
+
+.vitals__water-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.vitals__water-stats {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vitals__water-quick {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.vitals__water-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 10px 4px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  cursor: pointer;
+  color: var(--text-primary);
+  transition: all 0.2s;
+}
+
+.vitals__water-btn:active {
+  background: rgba(0, 212, 255, 0.1);
+  border-color: var(--accent-primary);
+  transform: scale(0.95);
+}
+
+/* Vital cards */
+.vitals__vital-card { padding: 16px; margin-bottom: 10px; }
+
+.vitals__vital-header {
+  display: flex;
+  align-items: center;
+}

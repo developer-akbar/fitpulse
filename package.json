@@ -1,0 +1,36 @@
+{
+  "name": "fitpulse",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cap:sync": "npm run build && npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor-community/sqlite": "^5.6.2",
+    "@capacitor/android": "^5.6.0",
+    "@capacitor/app": "^5.0.7",
+    "@capacitor/core": "^5.6.0",
+    "@capacitor/device": "^5.0.7",
+    "@capacitor/motion": "^5.0.6",
+    "date-fns": "^2.30.0",
+    "lucide-react": "^0.294.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "recharts": "^2.10.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^5.7.8",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "sharp": "^0.34.5",
+    "typescript": "^6.0.3",
+    "vite": "^5.0.8"
+  }
+}
